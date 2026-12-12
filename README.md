@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/boarding-pass.svg" alt="genzou — boarding pass, KIX (Osaka) → YVR (Vancouver), status: open to work" width="100%" />
+</p>
 
-<!--
-**genzou9201/genzou9201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### itinerary
 
-Here are some ideas to get you started:
+Osaka → Vancouver. Building products with Flutter and TypeScript at Odorutonkatsu LLC — from mobile apps to the web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### carry-on
+
+- **[date_range_calendar](https://pub.dev/packages/date_range_calendar)** — a Flutter widget for picking date ranges, published on pub.dev ([source](https://github.com/genzou9201/flutter_date_range_calendar))
+
+— [@genzou9201](https://x.com/genzou9201)
