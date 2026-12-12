@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="genzou — boarding pass from KIX (Osaka) to YVR (Vancouver), status: open to work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72 44 1056 332" width="1056" height="332" role="img" aria-label="genzou — boarding pass from KIX (Osaka) to YVR (Vancouver), status: open to work">
   <title>genzou — Boarding Pass</title>
   <desc>Thermal-stock ticket: a main coupon and a torn-off stub, separated by a real perforation with punched notches at both edges. The barcode is drawn, not fetched.</desc>
   <defs>
@@ -6,10 +6,16 @@
       <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="23" result="n"/>
       <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.10  0 0 0 0 0.08  0 0 0 0.4 0"/>
     </filter>
+    <mask id="bp-notch" maskUnits="userSpaceOnUse" x="72" y="44" width="1056" height="332">
+      <rect x="72" y="44" width="1056" height="332" fill="#fff"/>
+      <circle cx="856" cy="44" r="11" fill="#000"/>
+      <circle cx="856" cy="376" r="11" fill="#000"/>
+    </mask>
     <clipPath id="bp-card"><rect x="72" y="44" width="1056" height="332" rx="10"/></clipPath>
   </defs>
 
-  <rect width="1200" height="420" fill="#191d24"/>
+  <g mask="url(#bp-notch)">
+
 
   <!-- ticket -->
   <rect x="72" y="44" width="1056" height="332" rx="10" fill="#f7f3e9"/>
@@ -53,8 +59,6 @@
 
   <!-- perforation, with punched notches where it meets the edge -->
   <line x1="856" y1="60" x2="856" y2="360" stroke="#c9c2b0" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>
-  <circle cx="856" cy="44" r="11" fill="#191d24"/>
-  <circle cx="856" cy="376" r="11" fill="#191d24"/>
 
   <!-- stub -->
   <text x="888" y="134" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="3">PASSENGER</text>
@@ -88,4 +92,5 @@
   <text x="1100" y="348" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" fill="#8a8272" letter-spacing="2.5" data-slot="website" data-max="18" data-case="upper">ODORUTONKATSU LLC</text>
 
   <rect x="72" y="44" width="1056" height="332" rx="10" filter="url(#bp-stock)" opacity="0.5"/>
+  </g>
 </svg>
